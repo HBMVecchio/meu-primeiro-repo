@@ -11,7 +11,7 @@ Este é um repositório de exemplo criado para aprender a usar o GitHub com Clau
 ## Funcionalidades
 
 - Calculadora simples
-- Conversão de temperatuas
+- Conversão de temperaturas
 - Gerador de números aleatórios
 
 ## Requisitos
